@@ -1,4 +1,6 @@
-# Welcome to the Tower wiki!
+Welcome to the Tower wiki!
 
-## Gameplay
-## Developer Notes
+Click a link below to learn more about this game:
+
+* [Gameplay](Gameplay)
+* [Developer Notes](Developer Notes)
