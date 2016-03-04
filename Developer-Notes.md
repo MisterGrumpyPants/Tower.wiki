@@ -8,7 +8,7 @@ Here is an example feature section:
 
 ***
 
-### Format for menus (Rabadash8820)
+### Format for menus ([Rabadash8820](https://github.com/Rabadash8820))
 I think that menus should have a slightly transparent background, with opaque buttons.  I'm thinking everything could have a slight blueish color.  Thoughts?
 
 - Not bad.  Maybe red though, not blue.  (MisterGrumpyPants)
@@ -24,6 +24,26 @@ I think that menus should have a slightly transparent background, with opaque bu
 ***
 
 All following feature sections are legit...
+
+***
+
+### Android Development Links ([Rabadash8820](https://github.com/Rabadash8820))
+
+ Checklist for developing for Android with Unity (assuming 64-bit Windows development machine):
+ * Unity 3D
+ * Android SDK
+ * Java SDK (JDK)
+ * An Android device or two, with their associated drivers
+ * An Android emulator
+
+Here's a list of some good Android Emulators:  
+[6 best Android emulators for PC](http://www.androidauthority.com/best-android-emulators-for-pc-655308/)
+
+Here's the **official** breakdown of the percent of devices using certain Android versions, screen sizes/densities, and OpenGL versions  
+[Dashboards | Android Developer](https://developer.android.com/about/dashboards/index.html#Screens)
+
+Here's the **official** breakdown of Android versions, codenames, and API levels  
+[Codenames, Tags, and Build Numbers](https://source.android.com/source/build-numbers.html)
 
 ***
 
