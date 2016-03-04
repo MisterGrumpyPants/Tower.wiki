@@ -14,7 +14,7 @@ The most annoying part of this setup, so far, has been the Visual Studio Emulato
  * 6GB memory or higher
  * Hyper-V support (which may require some BIOS tweaking)
 
-## Helpful Articles
+## Helpful Links
 
 Here's a list of some good Android Emulators:  
 [6 best Android emulators for PC](http://www.androidauthority.com/best-android-emulators-for-pc-655308/)
