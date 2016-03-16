@@ -7,12 +7,12 @@ Checklist for developing for Android with Unity (assuming 64-bit Windows develop
  4. An Android device or two / their associated drivers
  5. Unity Remote
 
-Based on my research (see links below), we should either be using the Genymotion emulator (made for Android developers) or Visual Studio's Android emulator.  Since I HIGHLY recommend that we do all coding in Visual Studio, the latter seems most appropriate.  Also, I was able to find a nice helpful video for that one, but none for Genymotion.  Anytime that the game is stable enough for a build, we should also test it out on a physical device, using the Unity Remote app.  The more screen sizes and API levels we physically test, the better.
+Based on my research (see links below), we should either be using the Genymotion emulator (made for Android developers) or Visual Studio's Android emulator.  Since I HIGHLY recommend that we do all coding in Visual Studio, the latter seems most appropriate.  Also, I was able to find a nice helpful video for using that one with Unity, but none for Genymotion. In addition, the VS emulator appears to have some extra, awesome features like webcam emulation, simulation of 3D orientation and GPS location, etc.  Lastly, anytime that the game is stable enough for a build, we should also test it out on a physical device, using the Unity Remote app.  The more screen sizes and API levels we physically test, the better.
 
 The most annoying part of this setup, so far, has been the Visual Studio Emulator for Android, unfortunately.  The **official** system requirements for it can be found [here](https://msdn.microsoft.com/en-us/library/mt228280.aspx), but in a nutshell:
  * Windows 8 or higher, 64 bit, Pro (this part got me, make sure you're using pro!)
  * 6GB memory or higher
- * Hyper-V support (which may require some BIOS tweaking)
+ * Hyper-V support (a Windows feature that must be enabled and may require some BIOS tweaking)
 
 ## Helpful Links
 
